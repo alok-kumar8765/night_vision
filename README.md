@@ -25,9 +25,9 @@ Perfect for horror projects, live streams, Halloween effects, or experimental co
 
 ---
 
-# 🏅 **2. Badges**
+# 🏅 ** Badges**
 
-```
+
 ![License](https://img.shields.io/badge/license-MIT-red)
 ![Python](https://img.shields.io/badge/python-3.x-blue)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Live%20Filter-orange)
@@ -36,7 +36,7 @@ Perfect for horror projects, live streams, Halloween effects, or experimental co
 ![Issues](https://img.shields.io/github/issues/alok-kumar8765/night_vision)
 ![Pull Requests](https://img.shields.io/github/issues-pr/alok-kumar8765/night_vision)
 ![Code Quality](https://img.shields.io/badge/code%20quality-A+-brightgreen)
-```
+
 
 ---
 
